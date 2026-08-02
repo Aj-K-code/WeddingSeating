@@ -112,6 +112,8 @@ def timeline_html(cfg: dict) -> str:
       </div>
     </li>''')
     body = "\n".join(items)
+    note = (cfg.get("schedule_note") or "").strip()
+    note_html = (f'\n    <p class="tl-note fade-up">{esc(note)}</p>' if note else "")
     return f'''  <section class="evening">
     <div class="orn fade-up">
       <span class="line"></span>
@@ -122,7 +124,7 @@ def timeline_html(cfg: dict) -> str:
     <p class="sub fade-up">{esc(cfg.get("schedule_sub") or "")}</p>
     <ol class="tl">
 {body}
-    </ol>
+    </ol>{note_html}
   </section>
 '''
 
@@ -261,7 +263,7 @@ def main():
         "Tonight we celebrate",
         generic_inner,
         "Welcome to our reception",
-        "This page can't tell which family you are — please open the personal "
+        "This page can't tell which family you are. Please open the personal "
         "link we sent you to see your table, or ask anyone at the welcome table.",
         "",
         "",

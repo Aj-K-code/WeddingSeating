@@ -8,19 +8,20 @@
   "reception_venue_name": "Fountain Blue Banquets",
   "reception_venue_address": "2300 Mannheim Rd, Des Plaines, IL 60018",
   "reception_time_label": "Reception begins at 5:00 PM",
-  "welcome_message": "We are so happy you are here with us tonight. Find your seat, grab a drink, and get ready to celebrate — this evening is for you as much as it is for us.",
+  "welcome_message": "We are so happy you are here with us tonight. Find your seat, grab a drink, and get ready to celebrate. This evening is for you as much as it is for us.",
   "show_table_mates": true,
   "site_url": "https://aj-k-code.github.io/WeddingSeating",
   "schedule_title": "The Evening",
   "schedule_sub": "so you never miss a moment",
+  "schedule_note": "Times are subject to change",
   "schedule": [
     { "time": "5:00", "ampm": "PM", "title": "Cocktail Hour", "detail": "Drinks and hors d'oeuvres while the evening warms up." },
-    { "time": "6:00", "ampm": "PM", "title": "Grand Entrance & First Dance", "detail": "The wedding party enters — then our very first dance." },
+    { "time": "6:00", "ampm": "PM", "title": "Grand Entrance & First Dance", "detail": "The wedding party enters, then our very first dance." },
     { "time": "6:45", "ampm": "PM", "title": "Parent Dances", "detail": "" },
     { "time": "7:00", "ampm": "PM", "title": "Dinner Is Served", "detail": "" },
     { "time": "7:15", "ampm": "PM", "title": "Toasts & Speeches", "detail": "" },
     { "time": "7:30", "ampm": "PM", "title": "Bridal Party & Cousins Dances", "detail": "Performances from our favorite people." },
-    { "time": "8:00", "ampm": "PM", "title": "A Photo with You", "detail": "We will come around to every table for a picture together — please stay close to your seats!", "highlight": true },
+    { "time": "8:00", "ampm": "PM", "title": "A Photo with You", "detail": "We will come around to every table for a picture together. Please stay close to your seats!", "highlight": true },
     { "time": "8:30", "ampm": "PM", "title": "Cutting of the Cake", "detail": "" },
     { "time": "8:40", "ampm": "PM", "title": "Dance the Night Away", "detail": "The floor is yours until 10:00." }
   ]
